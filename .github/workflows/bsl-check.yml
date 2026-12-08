@@ -25,4 +25,4 @@ jobs:
           if [ "${{ github.ref_type }}" = "tag" ]; then
             TAG_ARG="--tag ${{ github.ref_name }}"
           fi
-          python3 .github/check_bsl.py src/*.bsl --expect-exports 43 $TAG_ARG
+          python3 .github/check_bsl.py src/*.bsl --expect-exports 44 $TAG_ARG
